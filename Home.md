@@ -1,1 +1,1 @@
-Welcome to the GrupoSuperPoderosas wiki!
+Sejam Bem-vindos ao nosso Grupo!!!
