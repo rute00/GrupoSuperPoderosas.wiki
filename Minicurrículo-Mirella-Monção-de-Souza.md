@@ -1,0 +1,2 @@
+Meu nome é Mirella, tenho 19 anos. Estou no 4º semestres no curso de Sistemas de Informação na Universidade Presbiteriana Mackenzie. Atualmente sou estagiária em desenvolvimento java na Hub Fintech, uma empresa de serviços financeiros que recentemente se tornou fintech da Magalu. Atuo com a linguagem de programação java, banco de dados MySQL, Spring Boot, estrutura de microserviços, testes unitários, GIT, Maven e trabalhamos com metodologia ágil. 
+Meu hobbie é ler, ouvir música, assistir filmes de assuntos diversos e estar com amigos e família. 
