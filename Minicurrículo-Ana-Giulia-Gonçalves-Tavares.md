@@ -1,3 +1,4 @@
+Nome: Ana Giulia
 Idade: 18 anos 
 Data de nascimento: 23/08/2003
 Formação: Graduanda de Sistemas de Informação na Universidade Presbiteriana Mackenzie, com conclusão prevista para Dez/2024.
