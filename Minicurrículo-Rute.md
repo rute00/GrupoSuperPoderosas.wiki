@@ -1,0 +1,1 @@
+Meu nome é Rute, tenho 23 anos. Atualmente estou cursando Sistemas na Universidade Presbiteriana Mackenzie. Em Junho/2021 comecei estagiar na Universidade Presbiteriana Mackenzie na área de TI. 
