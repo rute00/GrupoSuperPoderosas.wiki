@@ -6,3 +6,5 @@ DIAGRAMA DE SEQUÊNCIA
 
 ![Diagrama em branco (2)](https://user-images.githubusercontent.com/88807596/167343113-6720772d-6324-432c-bb62-16811b260319.jpeg)
 
+DIAGRAMA DE CLASSES DE PROJETO
+
