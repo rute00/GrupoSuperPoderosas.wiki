@@ -8,10 +8,9 @@ PROTÓTIPO
 
 DIAGRAMA DE SEQUÊNCIA
 
-![Diagrama em branco (2)](https://user-images.githubusercontent.com/88807596/167343113-6720772d-6324-432c-bb62-16811b260319.jpeg)
+![Diagrama em branco (2)](https://user-images.githubusercontent.com/88807596/167513692-1ccb329c-a3f4-4b7e-8b88-d45010afc5e2.jpeg)
 
 DIAGRAMA DE CLASSES DE PROJETO
 
-
-![Diagrama em branco (1)](https://user-images.githubusercontent.com/88807596/167513135-2a28d8fa-5ab4-476c-9752-965f36ed98b0.jpeg)
+![Diagrama em branco (3)](https://user-images.githubusercontent.com/88807596/167513722-50219a09-4407-434c-99c1-c5df1f376e84.jpeg)
 
