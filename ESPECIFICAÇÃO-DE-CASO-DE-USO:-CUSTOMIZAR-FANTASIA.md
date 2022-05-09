@@ -4,6 +4,7 @@ CONTRIBUIÇÃO INDIVIDUAL MIRELLA MONÇÃO DE SOUZA - Caso de Uso: Customizar Fa
 
 PROTÓTIPO:
 
+![Screenshot_43](https://user-images.githubusercontent.com/100171962/167499869-22e26eb2-7f46-43e1-972b-8ee6437112d7.png)
 
 
 DIAGRAMA DE SEQUENCIA: 
