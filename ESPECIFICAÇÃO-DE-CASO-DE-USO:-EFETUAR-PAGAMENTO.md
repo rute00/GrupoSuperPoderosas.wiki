@@ -1,6 +1,8 @@
 PROTÓTIPO
+
 ![Capturar](https://user-images.githubusercontent.com/88807596/167339591-dce8bdbc-5388-492d-aa70-d192af6e3985.PNG)
 
 DIAGRAMA DE SEQUÊNCIA
+
 ![Diagrama em branco (2)](https://user-images.githubusercontent.com/88807596/167343113-6720772d-6324-432c-bb62-16811b260319.jpeg)
 
