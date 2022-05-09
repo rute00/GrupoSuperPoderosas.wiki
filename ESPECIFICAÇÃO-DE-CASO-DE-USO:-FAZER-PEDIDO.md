@@ -11,3 +11,5 @@ DIAGRAMA DE SEQUÊNCIA
 ![diagrama de sequencia](https://user-images.githubusercontent.com/88154125/167321809-d3f48efe-2908-42b2-a72e-35fa20c21e29.png)
 
 DIAGRAMA DE CLASSES DE PROJETO
+
+![image](https://user-images.githubusercontent.com/88154125/167332633-922a68e5-b530-42ab-a298-83707131296b.png)
