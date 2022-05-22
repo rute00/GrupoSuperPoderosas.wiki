@@ -8,7 +8,7 @@ PROTÓTIPO
 
 DIAGRAMA DE SEQUÊNCIA 
 
-![Diagrama de caso de uso (2)](https://user-images.githubusercontent.com/88154125/167514684-2f09743d-9b04-49e6-9423-df586a33a69f.png)
+![Slide1](https://user-images.githubusercontent.com/88154125/169717731-55a42653-903f-47e5-ad27-4f1f1fac99f2.jpg)
 
 DIAGRAMA DE CLASSES DE PROJETO
 
