@@ -4,7 +4,7 @@ CONTRIBUIÇÃO INDIVIDUAL ANA GIULIA TAVARES - Caso de Uso: Fazer Pedido
 
 PROTÓTIPO
 
-![protótipo](https://user-images.githubusercontent.com/88154125/167319096-0aa9054c-7085-49f0-bec0-2b520e25c0b3.png)
+![PROTOTIPO](https://user-images.githubusercontent.com/88154125/170395620-d0f45dbb-5b44-4506-8720-0980b0fca750.png)
 
 DIAGRAMA DE SEQUÊNCIA 
 
