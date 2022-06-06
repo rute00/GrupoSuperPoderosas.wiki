@@ -1,2 +1,3 @@
 
-![Diagrama de Classes](https://user-images.githubusercontent.com/100171962/170416519-9612138d-994b-4eaf-a51b-2ded09579280.png)
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/88154125/172255965-36c9c837-d273-4113-af7d-f6a342223391.png)
+
