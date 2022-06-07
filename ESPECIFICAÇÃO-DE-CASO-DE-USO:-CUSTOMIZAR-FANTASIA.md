@@ -8,7 +8,8 @@ PROTÓTIPO:
 
 DIAGRAMA DE SEQUENCIA: 
 
-![Diagrama de sequência básico (1)](https://user-images.githubusercontent.com/100171962/170413919-eb8d5016-36ca-419e-ac76-832a96c0d3f6.png)
+![Diagrama de sequência básico](https://user-images.githubusercontent.com/88807596/172268810-258d8b47-cc7e-4017-93e1-bea4c5713dea.png)
+
 
 DIAGRAMA DE CLASSES DE PROJETO
 
